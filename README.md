@@ -1,22 +1,11 @@
-# 🧟 Infested City Run
+# Infested City Run
 
 Videojuego 3D de tipo **Infinite Runner Shooter** desarrollado en **Unity 2022.3**.
 El jugador corre por una ciudad infestada de zombies, esquiva obstáculos, recoge monedas y dispara a los enemigos mientras la velocidad aumenta progresivamente.
 
----
 
-## 🎮 Mecánicas
 
-- **Movimiento automático** hacia adelante con velocidad creciente
-- **3 carriles** — cambio con `A` / `D`
-- **Salto** con `Espacio`
-- **Disparo** con `F` (elimina zombies, rebota en autos)
-- **Monedas** flotantes recolectables
-- **Dificultad progresiva** — cada minuto la velocidad aumenta ×1.10
-
----
-
-## 📁 Estructura del proyecto
+## Estructura del proyecto
 
 ```
 Assets/
@@ -38,14 +27,6 @@ Assets/
 └── Interfaz/          Elementos de UI
 ```
 
----
-
-## 👥 Integrantes
-
-| Nombre | RUT |
-|--------|-----|
-| [Tu nombre aquí] | [Tu RUT] |
-| [Nombre compañero] | [RUT compañero] |
 
 ---
 
