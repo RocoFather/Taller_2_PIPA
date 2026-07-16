@@ -1,0 +1,41 @@
+# Unity carpetas generadas automaticamente - NO subir al repo
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+
+# Archivos de Visual Studio
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# Archivos de VS Code
+.vscode/
+.vsconfig
+
+# OS X
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# JetBrains / Rider
+.idea/
+*.sln.iml
+
+# Assets del Asset Store - catalogos de importacion
+/[Aa]ssets/[Aa]sset[Ss]tore-5.x/
+
+# Crashlytics
+crashlytics-build.properties
