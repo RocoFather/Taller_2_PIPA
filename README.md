@@ -26,11 +26,6 @@ Assets/
 ├── Escenas/           SampleScene
 └── Interfaz/          Elementos de UI
 ```
-Integrantes 
-| Nombre | RUT |
-|--------|-----|
-| Gary Roco | 21.763.824-0 |
-| Geovanni Lepe | 22.043.076-6 |
 
 ---
 
